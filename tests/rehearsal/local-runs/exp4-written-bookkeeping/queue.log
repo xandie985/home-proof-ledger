@@ -1,0 +1,11 @@
+2026-11-25 01:22:34  server remote-1111: http://localhost:1111/v1, 4 slot(s), model qwen3.8-27b-ud-q4-k-xl
+2026-11-25 01:22:34  queue exp4-written-bookkeeping: runs [1, 2, 3, 4], thinking off
+2026-11-25 01:22:34  start r1 on remote-1111 slot 1
+2026-11-25 01:22:34  start r2 on remote-1111 slot 2
+2026-11-25 01:22:34  start r3 on remote-1111 slot 3
+2026-11-25 01:22:34  start r4 on remote-1111 slot 4
+2026-11-25 02:09:58  done  r4 on remote-1111: exit 0 after 47 min 
+2026-11-25 02:16:01  done  r1 on remote-1111: exit 0 after 53 min 
+2026-11-25 02:16:17  done  r2 on remote-1111: exit 0 after 54 min 
+2026-11-25 02:18:57  done  r3 on remote-1111: exit 0 after 56 min 
+2026-11-25 02:18:57  queue finished: 4 run(s), 0 failed

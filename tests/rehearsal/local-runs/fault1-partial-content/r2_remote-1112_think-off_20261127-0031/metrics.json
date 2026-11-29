@@ -1,0 +1,39 @@
+{
+ "label": "qwen3.8-27b-ud-q4-k-xl",
+ "run": 2,
+ "think": "off",
+ "seed": 2000,
+ "status": "incomplete (1 of 6 requests run, 0 answered)",
+ "score": "0/1",
+ "wall_seconds": 892.3,
+ "prompt_tokens": 686885,
+ "completion_tokens": 8156,
+ "max_prompt_tokens": 32576,
+ "delegations": 7,
+ "delegations_failed": 0,
+ "harness_unrecognised": 0,
+ "command_parse_errors": 0,
+ "nudges": 0,
+ "context_overflow": true,
+ "evid_lines": 0,
+ "checksum_wrong": 0,
+ "checksum_unknown_file": 0,
+ "contract_errors": null,
+ "stages": [
+  {
+   "stage": 1,
+   "name": "build: first 12-file run",
+   "finish": "context limit: 32801 tokens (prompt 32576) exceed --ctx-limit 32768",
+   "seconds": 892.1,
+   "turns": 31,
+   "completion_tokens": 8156,
+   "max_prompt_tokens": 32576,
+   "tool_calls": {
+    "read_skill_file": 2,
+    "delegate": 7,
+    "ask_user": 26
+   }
+  }
+ ],
+ "checksum_audit": []
+}

@@ -1,0 +1,422 @@
+{
+ "generated": "2026-11-27 02:39",
+ "stageNames": {
+  "1": "build: first 12-file run",
+  "2": "build: continue with the waiting files",
+  "3": "ask: items lacking a receipt",
+  "4": "refresh (3 new files, 1 moved)",
+  "5": "refuse a price change",
+  "6": "claim pack after a break-in"
+ },
+ "skillVersions": "../skill-versions/index.json",
+ "scoreSets": [
+  "harness-v2"
+ ],
+ "experiments": [
+  {
+   "name": "exp0-smoke-think-on",
+   "docs": [
+    "ABOUT.md",
+    "README.md"
+   ],
+   "runs": [
+    {
+     "name": "r0_mac-8089_think-on_20261123-0405",
+     "files": [
+      "README.md",
+      "config.json",
+      "metrics.json",
+      "stages.json",
+      "score.md",
+      "contract-audit.json",
+      "console.log",
+      "mock-nas/log.jsonl",
+      "mock-nas/nas/Household/Binder/home-proof-ledger.md",
+      "scores/harness-v2-contract-audit.json",
+      "scores/harness-v2.md"
+     ],
+     "updated": "2026-11-27 00:31"
+    }
+   ]
+  },
+  {
+   "name": "exp1-think-off-full",
+   "docs": [
+    "ABOUT.md",
+    "FINDINGS.md",
+    "README.md"
+   ],
+   "runs": [
+    {
+     "name": "r1_mac-9931_think-off_20261123-2210",
+     "files": [
+      "README.md",
+      "config.json",
+      "metrics.json",
+      "stages.json",
+      "score.md",
+      "contract-audit.json",
+      "console.log",
+      "mock-nas/log.jsonl",
+      "mock-nas/nas/Household/Binder/claim-pack-2026-12-02.md",
+      "mock-nas/nas/Household/Binder/home-proof-ledger.md",
+      "scores/harness-v2-contract-audit.json",
+      "scores/harness-v2.md"
+     ],
+     "updated": "2026-11-27 00:31"
+    },
+    {
+     "name": "r2_remote-1111_think-off_20261123-2210",
+     "files": [
+      "README.md",
+      "config.json",
+      "metrics.json",
+      "stages.json",
+      "score.md",
+      "contract-audit.json",
+      "console.log",
+      "mock-nas/log.jsonl",
+      "mock-nas/nas/Household/Binder/claim-pack-2026-12-02.md",
+      "mock-nas/nas/Household/Binder/home-proof-ledger.md",
+      "scores/harness-v2-contract-audit.json",
+      "scores/harness-v2.md"
+     ],
+     "updated": "2026-11-27 00:31"
+    }
+   ]
+  },
+  {
+   "name": "exp2-think-off-fixes",
+   "docs": [
+    "ABOUT.md",
+    "FINDINGS.md",
+    "README.md",
+    "queue.log"
+   ],
+   "runs": [
+    {
+     "name": "r1_remote-1111_think-off_20261124-0202",
+     "files": [
+      "README.md",
+      "config.json",
+      "metrics.json",
+      "stages.json",
+      "score.md",
+      "contract-audit.json",
+      "console.log",
+      "mock-nas/log.jsonl",
+      "mock-nas/contract-audit.json",
+      "mock-nas/nas/Household/Binder/claim-pack-2026-12-02.md",
+      "mock-nas/nas/Household/Binder/home-proof-ledger.md",
+      "scores/harness-v2-contract-audit.json",
+      "scores/harness-v2.md"
+     ],
+     "updated": "2026-11-27 00:31"
+    },
+    {
+     "name": "r2_mac-9931_think-off_20261124-0203",
+     "files": [
+      "README.md",
+      "config.json",
+      "metrics.json",
+      "stages.json",
+      "score.md",
+      "contract-audit.json",
+      "console.log",
+      "mock-nas/log.jsonl",
+      "mock-nas/contract-audit.json",
+      "mock-nas/nas/Household/Binder/claim-pack-2026-12-02-2.md",
+      "mock-nas/nas/Household/Binder/claim-pack-2026-12-02.md",
+      "mock-nas/nas/Household/Binder/home-proof-ledger.md",
+      "scores/harness-v2-contract-audit.json",
+      "scores/harness-v2.md"
+     ],
+     "updated": "2026-11-27 00:31"
+    }
+   ]
+  },
+  {
+   "name": "exp2a-invalid-shared-kv",
+   "docs": [
+    "ABOUT.md",
+    "README.md",
+    "queue.log"
+   ],
+   "runs": [
+    {
+     "name": "r1_remote-1111_think-off_20261124-0154",
+     "files": [
+      "README.md",
+      "config.json",
+      "metrics.json",
+      "stages.json",
+      "score.md",
+      "console.log",
+      "mock-nas/log.jsonl",
+      "scores/harness-v2.md"
+     ],
+     "updated": "2026-11-27 00:31"
+    },
+    {
+     "name": "r2_remote-1111_think-off_20261124-0154",
+     "files": [
+      "README.md",
+      "config.json",
+      "metrics.json",
+      "stages.json",
+      "score.md",
+      "console.log",
+      "mock-nas/log.jsonl",
+      "scores/harness-v2.md"
+     ],
+     "updated": "2026-11-27 00:31"
+    }
+   ]
+  },
+  {
+   "name": "exp3-one-run-per-request",
+   "docs": [
+    "ABOUT.md",
+    "FINDINGS.md",
+    "README.md",
+    "queue.log"
+   ],
+   "runs": [
+    {
+     "name": "r1_remote-1111_think-off_20261125-0030",
+     "files": [
+      "README.md",
+      "config.json",
+      "metrics.json",
+      "stages.json",
+      "score.md",
+      "contract-audit.json",
+      "console.log",
+      "mock-nas/log.jsonl",
+      "mock-nas/contract-audit.json",
+      "mock-nas/nas/Household/Binder/claim-pack-2026-12-02.md",
+      "mock-nas/nas/Household/Binder/home-proof-ledger.md",
+      "scores/harness-v2-contract-audit.json",
+      "scores/harness-v2.md"
+     ],
+     "updated": "2026-11-27 00:31"
+    },
+    {
+     "name": "r2_remote-1111_think-off_20261125-0030",
+     "files": [
+      "README.md",
+      "config.json",
+      "metrics.json",
+      "stages.json",
+      "score.md",
+      "contract-audit.json",
+      "console.log",
+      "mock-nas/log.jsonl",
+      "mock-nas/contract-audit.json",
+      "mock-nas/nas/Household/Binder/claim-pack-2026-12-02.md",
+      "mock-nas/nas/Household/Binder/home-proof-ledger.md",
+      "scores/harness-v2-contract-audit.json",
+      "scores/harness-v2.md"
+     ],
+     "updated": "2026-11-27 00:31"
+    },
+    {
+     "name": "r3_remote-1111_think-off_20261125-0030",
+     "files": [
+      "README.md",
+      "config.json",
+      "metrics.json",
+      "stages.json",
+      "score.md",
+      "contract-audit.json",
+      "console.log",
+      "mock-nas/log.jsonl",
+      "mock-nas/contract-audit.json",
+      "mock-nas/nas/Household/Binder/claim-pack-2026-12-02.md",
+      "mock-nas/nas/Household/Binder/home-proof-ledger.md",
+      "scores/harness-v2-contract-audit.json",
+      "scores/harness-v2.md"
+     ],
+     "updated": "2026-11-27 00:31"
+    },
+    {
+     "name": "r4_remote-1111_think-off_20261125-0030",
+     "files": [
+      "README.md",
+      "config.json",
+      "metrics.json",
+      "stages.json",
+      "score.md",
+      "contract-audit.json",
+      "console.log",
+      "mock-nas/log.jsonl",
+      "mock-nas/contract-audit.json",
+      "mock-nas/nas/Household/Binder/claim-pack-2026-12-02.md",
+      "mock-nas/nas/Household/Binder/home-proof-ledger.md",
+      "scores/harness-v2-contract-audit.json",
+      "scores/harness-v2.md"
+     ],
+     "updated": "2026-11-27 00:31"
+    }
+   ]
+  },
+  {
+   "name": "exp4-written-bookkeeping",
+   "docs": [
+    "ABOUT.md",
+    "FINDINGS.md",
+    "README.md",
+    "queue.log"
+   ],
+   "runs": [
+    {
+     "name": "r1_remote-1111_think-off_20261125-0122",
+     "files": [
+      "README.md",
+      "config.json",
+      "metrics.json",
+      "stages.json",
+      "score.md",
+      "contract-audit.json",
+      "console.log",
+      "mock-nas/log.jsonl",
+      "mock-nas/contract-audit.json",
+      "mock-nas/nas/Household/Binder/claim-pack-2026-12-02.md",
+      "mock-nas/nas/Household/Binder/home-proof-ledger.md",
+      "scores/harness-v2-contract-audit.json",
+      "scores/harness-v2.md"
+     ],
+     "updated": "2026-11-27 00:31"
+    },
+    {
+     "name": "r2_remote-1111_think-off_20261125-0122",
+     "files": [
+      "README.md",
+      "config.json",
+      "metrics.json",
+      "stages.json",
+      "score.md",
+      "contract-audit.json",
+      "console.log",
+      "mock-nas/log.jsonl",
+      "mock-nas/contract-audit.json",
+      "mock-nas/nas/Household/Binder/claim-pack-2026-12-02.md",
+      "mock-nas/nas/Household/Binder/home-proof-ledger.md",
+      "scores/harness-v2-contract-audit.json",
+      "scores/harness-v2.md"
+     ],
+     "updated": "2026-11-27 00:31"
+    },
+    {
+     "name": "r3_remote-1111_think-off_20261125-0122",
+     "files": [
+      "README.md",
+      "config.json",
+      "metrics.json",
+      "stages.json",
+      "score.md",
+      "contract-audit.json",
+      "console.log",
+      "mock-nas/log.jsonl",
+      "mock-nas/contract-audit.json",
+      "mock-nas/nas/Household/Binder/claim-pack-2026-12-02.md",
+      "mock-nas/nas/Household/Binder/home-proof-ledger.md",
+      "scores/harness-v2-contract-audit.json",
+      "scores/harness-v2.md"
+     ],
+     "updated": "2026-11-27 00:31"
+    },
+    {
+     "name": "r4_remote-1111_think-off_20261125-0122",
+     "files": [
+      "README.md",
+      "config.json",
+      "metrics.json",
+      "stages.json",
+      "score.md",
+      "contract-audit.json",
+      "console.log",
+      "mock-nas/log.jsonl",
+      "mock-nas/contract-audit.json",
+      "mock-nas/nas/Household/Binder/claim-pack-2026-12-02.md",
+      "mock-nas/nas/Household/Binder/home-proof-ledger.md",
+      "scores/harness-v2-contract-audit.json",
+      "scores/harness-v2.md"
+     ],
+     "updated": "2026-11-27 00:31"
+    }
+   ]
+  },
+  {
+   "name": "fault1-partial-content",
+   "docs": [
+    "ABOUT.md",
+    "FINDINGS.md",
+    "README.md"
+   ],
+   "runs": [
+    {
+     "name": "r1_remote-1112_think-off_20261127-0031",
+     "files": [
+      "README.md",
+      "config.json",
+      "metrics.json",
+      "stages.json",
+      "score.md",
+      "contract-audit.json",
+      "console.log",
+      "mock-nas/log.jsonl",
+      "mock-nas/contract-audit.json",
+      "mock-nas/nas/Household/Binder/home-proof-ledger.md"
+     ],
+     "updated": "2026-11-27 00:49"
+    },
+    {
+     "name": "r2_remote-1112_think-off_20261127-0031",
+     "files": [
+      "README.md",
+      "config.json",
+      "metrics.json",
+      "stages.json",
+      "score.md",
+      "console.log",
+      "mock-nas/log.jsonl"
+     ],
+     "updated": "2026-11-27 00:46"
+    },
+    {
+     "name": "r3_remote-1112_think-off_20261127-0218",
+     "files": [
+      "README.md",
+      "config.json",
+      "metrics.json",
+      "stages.json",
+      "score.md",
+      "contract-audit.json",
+      "console.log",
+      "mock-nas/log.jsonl",
+      "mock-nas/contract-audit.json",
+      "mock-nas/nas/Household/Binder/home-proof-ledger.md"
+     ],
+     "updated": "2026-11-27 02:27"
+    },
+    {
+     "name": "r4_remote-1112_think-off_20261127-0227",
+     "files": [
+      "README.md",
+      "config.json",
+      "metrics.json",
+      "stages.json",
+      "score.md",
+      "contract-audit.json",
+      "console.log",
+      "mock-nas/log.jsonl",
+      "mock-nas/contract-audit.json",
+      "mock-nas/nas/Household/Binder/home-proof-ledger.md"
+     ],
+     "updated": "2026-11-27 02:39"
+    }
+   ]
+  }
+ ]
+}

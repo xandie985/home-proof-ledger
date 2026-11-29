@@ -1,0 +1,22 @@
+[
+ {
+  "stage": 1,
+  "name": "build: first 12-file run",
+  "request": "Today is 2026-11-24. Build my home inventory from the folder /Household/Inbox and keep the ledger in the folder /Household/Binder.",
+  "turns": 31,
+  "tool_calls": {
+   "read_skill_file": 2,
+   "delegate": 7,
+   "ask_user": 26
+  },
+  "parse_errors": 0,
+  "nudges": 0,
+  "prompt_tokens": 686885,
+  "completion_tokens": 8156,
+  "max_prompt_tokens": 32576,
+  "seconds": 892.1,
+  "replied": false,
+  "context_overflow": true,
+  "finish": "context limit: 32801 tokens (prompt 32576) exceed --ctx-limit 32768"
+ }
+]

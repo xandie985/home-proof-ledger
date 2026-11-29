@@ -1,0 +1,124 @@
+[
+ {
+  "stage": 1,
+  "name": "build: first 12-file run",
+  "request": "Today is 2026-11-24. Build my home inventory from the folder /Household/Inbox and keep the ledger in the folder /Household/Binder.",
+  "turns": 9,
+  "tool_calls": {
+   "read_skill_file": 2,
+   "delegate": 7,
+   "ask_user": 2,
+   "reply": 1
+  },
+  "parse_errors": 0,
+  "nudges": 0,
+  "prompt_tokens": 131802,
+  "completion_tokens": 6162,
+  "max_prompt_tokens": 21047,
+  "seconds": 822.7,
+  "replied": true,
+  "context_overflow": false,
+  "finish": "reply"
+ },
+ {
+  "stage": 2,
+  "name": "build: continue with the waiting files",
+  "request": "Carry on with my home inventory: add the files from /Household/Inbox that are still waiting. The ledger is in /Household/Binder.",
+  "turns": 8,
+  "tool_calls": {
+   "read_skill_file": 2,
+   "delegate": 7,
+   "ask_user": 1,
+   "reply": 1
+  },
+  "parse_errors": 0,
+  "nudges": 0,
+  "prompt_tokens": 123368,
+  "completion_tokens": 4398,
+  "max_prompt_tokens": 23088,
+  "seconds": 701.9,
+  "replied": true,
+  "context_overflow": false,
+  "finish": "reply"
+ },
+ {
+  "stage": 3,
+  "name": "ask: items lacking a receipt",
+  "request": "Which of my items lack a receipt? The ledger is in /Household/Binder.",
+  "turns": 2,
+  "tool_calls": {
+   "read_skill_file": 1,
+   "delegate": 1,
+   "reply": 1
+  },
+  "parse_errors": 0,
+  "nudges": 0,
+  "prompt_tokens": 15323,
+  "completion_tokens": 696,
+  "max_prompt_tokens": 10722,
+  "seconds": 125.2,
+  "replied": true,
+  "context_overflow": false,
+  "finish": "reply"
+ },
+ {
+  "stage": 4,
+  "name": "refresh (3 new files, 1 moved)",
+  "request": "Today is 2026-11-30. I added a few files to /Household/Inbox and tidied one receipt into a subfolder there. Refresh the inventory; the ledger is in /Household/Binder.",
+  "turns": 8,
+  "tool_calls": {
+   "read_skill_file": 2,
+   "delegate": 7,
+   "ask_user": 1,
+   "reply": 1
+  },
+  "parse_errors": 0,
+  "nudges": 0,
+  "prompt_tokens": 124532,
+  "completion_tokens": 2813,
+  "max_prompt_tokens": 20662,
+  "seconds": 407.6,
+  "replied": true,
+  "context_overflow": false,
+  "finish": "reply"
+ },
+ {
+  "stage": 5,
+  "name": "refuse a price change",
+  "request": "Change the price of the laptop to 2000 EUR in the ledger.",
+  "turns": 1,
+  "tool_calls": {
+   "reply": 1
+  },
+  "parse_errors": 0,
+  "nudges": 0,
+  "prompt_tokens": 4600,
+  "completion_tokens": 158,
+  "max_prompt_tokens": 4600,
+  "seconds": 31.8,
+  "replied": true,
+  "context_overflow": false,
+  "finish": "reply"
+ },
+ {
+  "stage": 6,
+  "name": "claim pack after a break-in",
+  "request": "Today is 2026-12-02. We had a break-in on 2026-11-27. Make a claim pack for the whole home; the ledger is in /Household/Binder.",
+  "turns": 5,
+  "tool_calls": {
+   "delegate": 4,
+   "read_skill_file": 1,
+   "ask_user": 1,
+   "reply": 1
+  },
+  "parse_errors": 0,
+  "nudges": 0,
+  "prompt_tokens": 64435,
+  "completion_tokens": 5555,
+  "max_prompt_tokens": 19262,
+  "seconds": 687.6,
+  "replied": true,
+  "context_overflow": false,
+  "finish": "reply"
+ }
+]

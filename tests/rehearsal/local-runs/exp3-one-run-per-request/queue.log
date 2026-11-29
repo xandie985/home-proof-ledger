@@ -1,0 +1,11 @@
+2026-11-25 00:30:31  server remote-1111: http://localhost:1111/v1, 4 slot(s), model qwen3.8-27b-ud-q4-k-xl
+2026-11-25 00:30:31  queue exp3-one-run-per-request: runs [1, 2, 3, 4], thinking off
+2026-11-25 00:30:31  start r1 on remote-1111 slot 1
+2026-11-25 00:30:31  start r2 on remote-1111 slot 2
+2026-11-25 00:30:31  start r3 on remote-1111 slot 3
+2026-11-25 00:30:31  start r4 on remote-1111 slot 4
+2026-11-25 01:13:14  done  r3 on remote-1111: exit 0 after 43 min 
+2026-11-25 01:16:15  done  r2 on remote-1111: exit 0 after 46 min 
+2026-11-25 01:16:49  done  r4 on remote-1111: exit 0 after 46 min 
+2026-11-25 01:17:25  done  r1 on remote-1111: exit 0 after 47 min 
+2026-11-25 01:17:25  queue finished: 4 run(s), 0 failed

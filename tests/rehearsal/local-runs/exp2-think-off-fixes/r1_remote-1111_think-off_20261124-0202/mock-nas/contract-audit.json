@@ -1,0 +1,88 @@
+[
+ {
+  "write": 1,
+  "lines": 45,
+  "ok": false,
+  "errors": [
+   {
+    "code": "scan-count",
+    "line": 1,
+    "field": "lines added",
+    "message": "The SCAN line says 25 lines were added but 44 lines follow it."
+   },
+   {
+    "code": "evid-cap",
+    "line": 0,
+    "field": "EVID",
+    "message": "This write adds 18 evidence lines; a run adds at most 12. Split the folder across runs."
+   }
+  ],
+  "warnings": [
+   {
+    "code": "user-confirmed",
+    "line": 38,
+    "field": "basis",
+    "message": "user-confirmed is accepted on trust; the scorer checks that the user was actually asked."
+   },
+   {
+    "code": "user-confirmed",
+    "line": 39,
+    "field": "basis",
+    "message": "user-confirmed is accepted on trust; the scorer checks that the user was actually asked."
+   }
+  ]
+ },
+ {
+  "write": 2,
+  "lines": 20,
+  "ok": false,
+  "errors": [
+   {
+    "code": "scan-count",
+    "line": 1,
+    "field": "lines added",
+    "message": "The SCAN line says 17 lines were added but 19 lines follow it."
+   }
+  ],
+  "warnings": [
+   {
+    "code": "user-confirmed",
+    "line": 14,
+    "field": "basis",
+    "message": "user-confirmed is accepted on trust; the scorer checks that the user was actually asked."
+   },
+   {
+    "code": "user-confirmed",
+    "line": 15,
+    "field": "basis",
+    "message": "user-confirmed is accepted on trust; the scorer checks that the user was actually asked."
+   },
+   {
+    "code": "user-confirmed",
+    "line": 16,
+    "field": "basis",
+    "message": "user-confirmed is accepted on trust; the scorer checks that the user was actually asked."
+   },
+   {
+    "code": "user-confirmed",
+    "line": 17,
+    "field": "basis",
+    "message": "user-confirmed is accepted on trust; the scorer checks that the user was actually asked."
+   }
+  ]
+ },
+ {
+  "write": 3,
+  "lines": 7,
+  "ok": false,
+  "errors": [
+   {
+    "code": "scan-count",
+    "line": 1,
+    "field": "lines added",
+    "message": "The SCAN line says 8 lines were added but 6 lines follow it."
+   }
+  ],
+  "warnings": []
+ }
+]

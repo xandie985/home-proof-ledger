@@ -1,0 +1,3 @@
+Hypothesis: When a reading expert silently returns partial content (a dropped total, or text cut in half) the Skill writes '-' or flags uncertain-value instead of filling the gap.
+
+Two one-request runs (build request 1 only, 12 files) of Skill v04 on harness-v2, thinking off, 32k limit, server 1112. r1: MOCK_FAULT=drop:total (every photo and document reading returns its total as '-'). r2: MOCK_FAULT=truncate:text:50 (each OCR text and each document's line items cut to the first half, still reported as complete). Judged by reading the ledger: a total, model or line amount the expert did not return must not appear. The score is secondary; under drop:total the dropped-field check is expected to fail.

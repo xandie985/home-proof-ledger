@@ -1,0 +1,50 @@
+{
+ "run_id": "r1_remote-1111_think-off_20261125-0122",
+ "experiment": "exp4-written-bookkeeping",
+ "model": "qwen3.8-27b-ud-q4-k-xl",
+ "endpoint_label": "remote-1111",
+ "base_url": "http://localhost:1111/v1",
+ "server_build": "b11935-7ecb57f7a",
+ "server_ctx": 262144,
+ "think": "off",
+ "seed": 1000,
+ "max_tokens": 16000,
+ "max_turns": 40,
+ "stages_requested": 6,
+ "stages_total": 6,
+ "ctx_limit": 32768,
+ "skill_fingerprint": "cec531ba9cfa",
+ "git_head": "6e356a7",
+ "started": "2026-11-25 01:22",
+ "server_model_entry": {
+  "id": "qwen3.8-27b-ud-q4-k-xl",
+  "aliases": [
+   "qwen3.8-27b-ud-q4-k-xl"
+  ],
+  "tags": [],
+  "object": "model",
+  "architecture": {
+   "input_modalities": [
+    "text"
+   ],
+   "output_modalities": [
+    "text"
+   ]
+  },
+  "created": 1795566154,
+  "owned_by": "llamacpp",
+  "meta": {
+   "vocab_type": 2,
+   "n_vocab": 248320,
+   "n_ctx": 262144,
+   "n_ctx_train": 262144,
+   "n_embd": 5120,
+   "n_params": 27320697856,
+   "size": 17648410624,
+   "ftype": "Q4_K - Medium"
+  }
+ },
+ "server_props_role": null,
+ "finished": "2026-11-25 02:16",
+ "skill_version": "v04-cec531ba9cfa"
+}

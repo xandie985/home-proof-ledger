@@ -1,0 +1,19 @@
+name: tests
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python3 tests/rehearsal/test_mock_guards.py
+      - run: python3 tests/rehearsal/ledger_contract.py selftest
+      - run: python3 tests/rehearsal/fault_injection.py
+      - name: Reference run reproduces the stored results
+        run: python3 tests/reference_run.py && git diff --exit-code tests/expected
+      - name: Stored runs re-score to the recorded numbers
+        run: python3 tests/rehearsal/rescore.py --check | diff - tests/expected/rescored.md

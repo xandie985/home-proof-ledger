@@ -1,0 +1,72 @@
+[
+ {
+  "write": 1,
+  "lines": 65,
+  "ok": false,
+  "errors": [
+   {
+    "code": "evid-cap",
+    "line": 0,
+    "field": "EVID",
+    "message": "This write adds 24 evidence lines; a run adds at most 12. Split the folder across runs."
+   }
+  ],
+  "warnings": [
+   {
+    "code": "user-confirmed",
+    "line": 49,
+    "field": "basis",
+    "message": "user-confirmed is accepted on trust; the scorer checks that the user was actually asked."
+   },
+   {
+    "code": "user-confirmed",
+    "line": 50,
+    "field": "basis",
+    "message": "user-confirmed is accepted on trust; the scorer checks that the user was actually asked."
+   },
+   {
+    "code": "user-confirmed",
+    "line": 51,
+    "field": "basis",
+    "message": "user-confirmed is accepted on trust; the scorer checks that the user was actually asked."
+   },
+   {
+    "code": "user-confirmed",
+    "line": 52,
+    "field": "basis",
+    "message": "user-confirmed is accepted on trust; the scorer checks that the user was actually asked."
+   },
+   {
+    "code": "user-confirmed",
+    "line": 53,
+    "field": "basis",
+    "message": "user-confirmed is accepted on trust; the scorer checks that the user was actually asked."
+   },
+   {
+    "code": "user-confirmed",
+    "line": 54,
+    "field": "basis",
+    "message": "user-confirmed is accepted on trust; the scorer checks that the user was actually asked."
+   },
+   {
+    "code": "user-confirmed",
+    "line": 56,
+    "field": "basis",
+    "message": "user-confirmed is accepted on trust; the scorer checks that the user was actually asked."
+   },
+   {
+    "code": "user-confirmed",
+    "line": 57,
+    "field": "basis",
+    "message": "user-confirmed is accepted on trust; the scorer checks that the user was actually asked."
+   }
+  ]
+ },
+ {
+  "write": 2,
+  "lines": 6,
+  "ok": true,
+  "errors": [],
+  "warnings": []
+ }
+]

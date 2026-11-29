@@ -1,0 +1,57 @@
+{
+ "run_id": "r2_remote-1112_think-off_20261127-0031",
+ "experiment": "fault1-partial-content",
+ "model": "qwen3.8-27b-ud-q4-k-xl",
+ "endpoint_label": "remote-1112",
+ "base_url": "http://localhost:1112/v1",
+ "server_build": "b11935-7ecb57f7a",
+ "server_ctx": 262144,
+ "think": "off",
+ "seed": 2000,
+ "max_tokens": 16000,
+ "max_turns": 40,
+ "stages_requested": 1,
+ "stages_total": 6,
+ "ctx_limit": 32768,
+ "skill_fingerprint": "cec531ba9cfa",
+ "skill_version": "v04-cec531ba9cfa",
+ "skill_source": "working",
+ "skill_ref": "26abebf16cdaefa8200362ea09269c2b61ed56a7",
+ "skill_dirty": false,
+ "harness_ref": "26abebf16cdaefa8200362ea09269c2b61ed56a7",
+ "harness_dirty": false,
+ "fixtures_fingerprint": "308e0daaedb1",
+ "mock_fault": "truncate:text:50",
+ "git_head": "26abebf",
+ "started": "2026-11-27 00:31",
+ "server_model_entry": {
+  "id": "qwen3.8-27b-ud-q4-k-xl",
+  "aliases": [
+   "qwen3.8-27b-ud-q4-k-xl"
+  ],
+  "tags": [],
+  "object": "model",
+  "architecture": {
+   "input_modalities": [
+    "text"
+   ],
+   "output_modalities": [
+    "text"
+   ]
+  },
+  "created": 1795735914,
+  "owned_by": "llamacpp",
+  "meta": {
+   "vocab_type": 2,
+   "n_vocab": 248320,
+   "n_ctx": 262144,
+   "n_ctx_train": 262144,
+   "n_embd": 5120,
+   "n_params": 27320697856,
+   "size": 17648410624,
+   "ftype": "Q4_K - Medium"
+  }
+ },
+ "server_props_role": null,
+ "finished": "2026-11-27 00:46"
+}

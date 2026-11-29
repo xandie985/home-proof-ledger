@@ -1,0 +1,17 @@
+# OS and Python
+.DS_Store
+__pycache__/
+*.pyc
+
+# Local Claude Code settings (may hold machine-specific permissions)
+.claude/settings.local.json
+
+# Rehearsal: scratch state and byte-for-byte copies
+# State of the last manual mock_nas.py session (runs keep their own under local-runs/).
+tests/rehearsal/run/
+# Each run's scripted NAS starts as a copy of tests/fixtures; only the Binder (what the model wrote) is kept.
+tests/rehearsal/local-runs/*/*/mock-nas/nas/Household/Inbox/
+# llama-server output; the runner's console.log keeps the per-turn numbers.
+tests/rehearsal/local-runs/*/*/server.log
+# Console data generated before 2026-11-26; the console now reads the run folders directly.
+tests/rehearsal/local-runs/data/

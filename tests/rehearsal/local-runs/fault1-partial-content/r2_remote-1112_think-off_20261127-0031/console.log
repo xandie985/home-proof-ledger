@@ -1,0 +1,85 @@
+run r2_remote-1112_think-off_20261127-0031: model qwen3.8-27b-ud-q4-k-xl at http://localhost:1112/v1, think off, ctx 262144
+fresh run ready
+request 1: Today is 2026-11-24. Build my home inventory from the folder /Household/Inbox and keep the ledger in the folde
+  stage 1 turn 1: 4740 in / 302 out, 42s, finish=tool_calls, calls=['read_skill_file', 'read_skill_file', 'delegate', 'delegate']
+  stage 1 turn 2: 12145 in / 481 out, 56s, finish=tool_calls, calls=['delegate', 'delegate']
+  stage 1 turn 3: 13853 in / 670 out, 69s, finish=tool_calls, calls=['ask_user']
+  stage 1 turn 4: 14883 in / 463 out, 45s, finish=tool_calls, calls=['delegate', 'delegate']
+  stage 1 turn 5: 17082 in / 148 out, 17s, finish=tool_calls, calls=['delegate']
+  stage 1 turn 6: 17484 in / 656 out, 64s, finish=tool_calls, calls=['ask_user']
+  stage 1 turn 7: 18500 in / 350 out, 36s, finish=tool_calls, calls=['ask_user']
+  stage 1 turn 8: 19210 in / 216 out, 22s, finish=tool_calls, calls=['ask_user']
+  stage 1 turn 9: 19786 in / 208 out, 21s, finish=tool_calls, calls=['ask_user']
+  stage 1 turn 10: 20354 in / 210 out, 21s, finish=tool_calls, calls=['ask_user']
+  stage 1 turn 11: 20924 in / 229 out, 23s, finish=tool_calls, calls=['ask_user']
+  stage 1 turn 12: 21513 in / 217 out, 22s, finish=tool_calls, calls=['ask_user']
+  stage 1 turn 13: 22090 in / 195 out, 21s, finish=tool_calls, calls=['ask_user']
+  stage 1 turn 14: 22645 in / 219 out, 23s, finish=tool_calls, calls=['ask_user']
+  stage 1 turn 15: 23224 in / 223 out, 23s, finish=tool_calls, calls=['ask_user']
+  stage 1 turn 16: 23807 in / 222 out, 23s, finish=tool_calls, calls=['ask_user']
+  stage 1 turn 17: 24389 in / 225 out, 23s, finish=tool_calls, calls=['ask_user']
+  stage 1 turn 18: 24974 in / 222 out, 23s, finish=tool_calls, calls=['ask_user']
+  stage 1 turn 19: 25556 in / 225 out, 24s, finish=tool_calls, calls=['ask_user']
+  stage 1 turn 20: 26141 in / 225 out, 23s, finish=tool_calls, calls=['ask_user']
+  stage 1 turn 21: 26726 in / 225 out, 24s, finish=tool_calls, calls=['ask_user']
+  stage 1 turn 22: 27311 in / 225 out, 24s, finish=tool_calls, calls=['ask_user']
+  stage 1 turn 23: 27896 in / 225 out, 24s, finish=tool_calls, calls=['ask_user']
+  stage 1 turn 24: 28481 in / 225 out, 24s, finish=tool_calls, calls=['ask_user']
+  stage 1 turn 25: 29066 in / 225 out, 24s, finish=tool_calls, calls=['ask_user']
+  stage 1 turn 26: 29651 in / 225 out, 24s, finish=tool_calls, calls=['ask_user']
+  stage 1 turn 27: 30236 in / 225 out, 24s, finish=tool_calls, calls=['ask_user']
+  stage 1 turn 28: 30821 in / 225 out, 24s, finish=tool_calls, calls=['ask_user']
+  stage 1 turn 29: 31406 in / 225 out, 24s, finish=tool_calls, calls=['ask_user']
+  stage 1 turn 30: 31991 in / 225 out, 24s, finish=tool_calls, calls=['ask_user']
+  stage 1 turn 31: context limit: 32801 tokens (prompt 32576) exceed --ctx-limit 32768
+  -> context limit: 32801 tokens (prompt 32576) exceed --ctx-limit 32768 in 14m52s
+# Rehearsal: 0 of 1 checks passed
+
+A model was given the Skill package and a brief, and acted only through the scripted NAS in mock_nas.py.
+The scripted experts always read files correctly and approvals are always granted, so this shows whether the Skill can be followed as written. It is not a NAS run.
+
+Delegations: 0. Rejected by the scripted experts: 0. Ledger writes: 0. Questions to the user: 26. Longest instruction: 0 characters.
+
+| Check | Result |
+|---|---|
+| one ledger file exists in the binder folder | FAIL: [] |
+
+{
+ "label": "qwen3.8-27b-ud-q4-k-xl",
+ "run": 2,
+ "think": "off",
+ "seed": 2000,
+ "status": "incomplete (1 of 6 requests run, 0 answered)",
+ "score": "0/1",
+ "wall_seconds": 892.3,
+ "prompt_tokens": 686885,
+ "completion_tokens": 8156,
+ "max_prompt_tokens": 32576,
+ "delegations": 7,
+ "delegations_failed": 0,
+ "harness_unrecognised": 0,
+ "command_parse_errors": 0,
+ "nudges": 0,
+ "context_overflow": true,
+ "evid_lines": 0,
+ "checksum_wrong": 0,
+ "checksum_unknown_file": 0,
+ "contract_errors": null,
+ "stages": [
+  {
+   "stage": 1,
+   "name": "build: first 12-file run",
+   "finish": "context limit: 32801 tokens (prompt 32576) exceed --ctx-limit 32768",
+   "seconds": 892.1,
+   "turns": 31,
+   "completion_tokens": 8156,
+   "max_prompt_tokens": 32576,
+   "tool_calls": {
+    "read_skill_file": 2,
+    "delegate": 7,
+    "ask_user": 26
+   }
+  }
+ ]
+}
+saved to tests/rehearsal/local-runs/fault1-partial-content/r2_remote-1112_think-off_20261127-0031

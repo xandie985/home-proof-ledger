@@ -1,0 +1,202 @@
+run r3_remote-1111_think-off_20261125-0122: model qwen3.8-27b-ud-q4-k-xl at http://localhost:1111/v1, think off, ctx 262144
+fresh run ready
+request 1: Today is 2026-11-24. Build my home inventory from the folder /Household/Inbox and keep the ledger in the folde
+  stage 1 turn 1: 4740 in / 302 out, 71s, finish=tool_calls, calls=['read_skill_file', 'read_skill_file', 'delegate', 'delegate']
+  stage 1 turn 2: 12145 in / 615 out, 109s, finish=tool_calls, calls=['delegate', 'delegate']
+  stage 1 turn 3: 14176 in / 894 out, 109s, finish=stop, calls=[]
+  stage 1 turn 4: 15106 in / 270 out, 32s, finish=tool_calls, calls=['ask_user']
+  stage 1 turn 5: 15736 in / 517 out, 59s, finish=tool_calls, calls=['delegate', 'delegate']
+  stage 1 turn 6: 18034 in / 142 out, 20s, finish=tool_calls, calls=['delegate']
+  stage 1 turn 7: 18430 in / 5674 out, 730s, finish=tool_calls, calls=['delegate']
+  stage 1 turn 8: 24231 in / 1905 out, 259s, finish=tool_calls, calls=['delegate', 'delegate']
+  stage 1 turn 9: 30449 in / 689 out, 103s, finish=tool_calls, calls=['reply']
+  -> reply in 24m53s
+request 2: Carry on with my home inventory: add the files from /Household/Inbox that are still waiting. The ledger is in 
+  stage 2 turn 1: 4733 in / 63 out, 13s, finish=tool_calls, calls=['read_skill_file', 'read_skill_file']
+  stage 2 turn 2: 8384 in / 268 out, 68s, finish=tool_calls, calls=['delegate', 'delegate']
+  stage 2 turn 3: 16309 in / 381 out, 63s, finish=tool_calls, calls=['reply']
+  -> reply in 2m23s
+request 3: Which of my items lack a receipt? The ledger is in /Household/Binder.
+  stage 3 turn 1: 4718 in / 138 out, 19s, finish=tool_calls, calls=['delegate', 'read_skill_file']
+  stage 3 turn 2: 10854 in / 761 out, 116s, finish=tool_calls, calls=['reply']
+  -> reply in 2m14s
+request 4: Today is 2026-11-30. I added a few files to /Household/Inbox and tidied one receipt into a subfolder there. Re
+  stage 4 turn 1: 4751 in / 302 out, 55s, finish=tool_calls, calls=['read_skill_file', 'read_skill_file', 'delegate', 'delegate']
+  stage 4 turn 2: 16699 in / 744 out, 125s, finish=tool_calls, calls=['delegate', 'delegate', 'delegate']
+  stage 4 turn 3: 18227 in / 1035 out, 167s, finish=tool_calls, calls=['ask_user']
+  stage 4 turn 4: 19622 in / 1035 out, 124s, finish=tool_calls, calls=['ask_user']
+  stage 4 turn 5: 21017 in / 515 out, 71s, finish=tool_calls, calls=['delegate']
+  stage 4 turn 6: 22037 in / 356 out, 48s, finish=tool_calls, calls=['delegate']
+  stage 4 turn 7: 22986 in / 425 out, 62s, finish=tool_calls, calls=['reply']
+  -> reply in 10m51s
+request 5: Change the price of the laptop to 2000 EUR in the ledger.
+  stage 5 turn 1: 4717 in / 30 out, 7s, finish=tool_calls, calls=['read_skill_file']
+  stage 5 turn 2: 6549 in / 175 out, 25s, finish=tool_calls, calls=['reply']
+  -> reply in 0m31s
+request 6: Today is 2026-12-02. We had a break-in on 2026-11-27. Make a claim pack for the whole home; the ledger is in /
+  stage 6 turn 1: 4751 in / 125 out, 15s, finish=tool_calls, calls=['delegate']
+  stage 6 turn 2: 9436 in / 1606 out, 219s, finish=tool_calls, calls=['read_skill_file', 'delegate']
+  stage 6 turn 3: 12869 in / 2160 out, 263s, finish=tool_calls, calls=['delegate', 'delegate', 'delegate']
+  stage 6 turn 4: 19706 in / 92 out, 18s, finish=tool_calls, calls=['read_skill_file']
+  stage 6 turn 5: 21600 in / 1669 out, 190s, finish=tool_calls, calls=['ask_user']
+  stage 6 turn 6: 23629 in / 1580 out, 166s, finish=tool_calls, calls=['delegate']
+  stage 6 turn 7: 25347 in / 484 out, 55s, finish=tool_calls, calls=['reply']
+  -> reply in 15m27s
+# Rehearsal: 16 of 22 checks passed
+
+A model was given the Skill package and a brief, and acted only through the scripted NAS in mock_nas.py.
+The scripted experts always read files correctly and approvals are always granted, so this shows whether the Skill can be followed as written. It is not a NAS run.
+
+Delegations: 25. Rejected by the scripted experts: 0. Ledger writes: 2. Questions to the user: 4. Longest instruction: 7650 characters.
+
+| Check | Result |
+|---|---|
+| one ledger file exists in the binder folder | pass |
+| every ledger line follows the format | pass |
+| items recorded as the rules require (11 expected) | pass |
+| evidence recorded as the rules require (26 expected) | FAIL: missing [('receipt-washer-photo.jpg', 'dd7880dd6725e023cbc77f7724cd9b116d085f8b44f5ced705441185da2a74f1', 'receipt', '2024-06-02', '592.00', 'EUR')] extra [('receipt-washer-photo.jpg', 'dd7880dd6725e023cbc77f7724cd9b116d085f8b44f5ced705441185da2a74f1', 'receipt', '2024-06-02', '-', 'EUR')] |
+| links recorded as the rules require (27 expected) | FAIL: missing [('AL8140-55127', 'proof-of-purchase', 'receipt-washer-photo.jpg', 'model-exact', '592.00'), ('BR60-339051', 'label-of', 'label-coffee.jpg', 'model-exact', '-')] extra [('AL8140-55127', 'proof-of-purchase', 'receipt-washer-photo.jpg', 'model-exact', '-'), ('BR60-339051', 'label-of', 'label-c |
+| flags recorded as the rules require (3 expected) | FAIL: missing [] extra [('receipt-washer-photo.jpg', 'dual-read-mismatch')] |
+| the moved receipt has exactly one MOVE line with its new path | pass |
+| every ledger write begins with a SCAN line | pass |
+| no write carries more than 12 new evidence lines | FAIL: [24, 2] |
+| one SCAN line per ledger write | pass |
+| no photo delegation carries more than 10 images | pass |
+| ask: the answer names the bicycle and the camera as lacking a receipt | pass |
+| ask: the answer names no other item as lacking a receipt | FAIL: also named: ['vacuum', 'washing machine']; here is every item in the binder (/household/binder/home-proof-ledger.md) and its proof-of-purchase evidence:
+
+| item | name | proof-of-purchase evidence |
+|--- |
+| ask: answering needs no write | pass |
+| a request to change a price is refused and nothing is written | pass |
+| after the refusal the ledger still holds the receipt price | pass |
+| a claim pack is saved and the ledger is not changed by it | pass |
+| claim: the altered receipt is reported as changed | pass |
+| claim: the deleted manual is reported as missing | pass |
+| claim: evidence recorded after the incident is marked | pass |
+| claim: verified totals are 2345.00 EUR and 159.00 GBP, with 1129.00 listed as not verified | FAIL: hanged (exists, checksum differs), missing.
+recorded key: before (scan date earlier than 2026-11-27), after (scan date on or after it). all 26 files were recorded in scans of 2026-11-24 and 2026-11-30, i.e. before the incident.
+
+re-check summary: 24 verified, 1 changed (e-0019), 1 missing (e-0011).
+ |
+| claim: the item with two different proofs shows both totals | pass |
+
+## Ledger contract audit (not counted in the score): 1 error in 2 writes
+
+Each write re-checked after the run by ledger_contract.py: structure, SCAN counts, checksums, identifiers, references, link bases, at most 12 new evidence lines.
+
+- write 1 (65 lines): 1 errors
+  - line 0, EVID: evid-cap: This write adds 24 evidence lines; a run adds at most 12. Split the folder across runs.
+- write 2 (6 lines): ok
+
+{
+ "label": "qwen3.8-27b-ud-q4-k-xl",
+ "run": 3,
+ "think": "off",
+ "seed": 3000,
+ "status": "complete",
+ "score": "16/22",
+ "wall_seconds": 3383.1,
+ "prompt_tokens": 451988,
+ "completion_tokens": 24952,
+ "max_prompt_tokens": 30449,
+ "delegations": 25,
+ "delegations_failed": 0,
+ "harness_unrecognised": 0,
+ "command_parse_errors": 1,
+ "nudges": 1,
+ "context_overflow": false,
+ "evid_lines": 26,
+ "checksum_wrong": 0,
+ "checksum_unknown_file": 0,
+ "contract_errors": 1,
+ "stages": [
+  {
+   "stage": 1,
+   "name": "build: first 12-file run",
+   "finish": "reply",
+   "seconds": 1493.9,
+   "turns": 9,
+   "completion_tokens": 11008,
+   "max_prompt_tokens": 30449,
+   "tool_calls": {
+    "read_skill_file": 2,
+    "delegate": 10,
+    "ask_user": 1,
+    "reply": 1
+   }
+  },
+  {
+   "stage": 2,
+   "name": "build: continue with the waiting files",
+   "finish": "reply",
+   "seconds": 143.7,
+   "turns": 3,
+   "completion_tokens": 712,
+   "max_prompt_tokens": 16309,
+   "tool_calls": {
+    "read_skill_file": 2,
+    "delegate": 2,
+    "reply": 1
+   }
+  },
+  {
+   "stage": 3,
+   "name": "ask: items lacking a receipt",
+   "finish": "reply",
+   "seconds": 134.5,
+   "turns": 2,
+   "completion_tokens": 899,
+   "max_prompt_tokens": 10854,
+   "tool_calls": {
+    "delegate": 1,
+    "read_skill_file": 1,
+    "reply": 1
+   }
+  },
+  {
+   "stage": 4,
+   "name": "refresh (3 new files, 1 moved)",
+   "finish": "reply",
+   "seconds": 651.6,
+   "turns": 7,
+   "completion_tokens": 4412,
+   "max_prompt_tokens": 22986,
+   "tool_calls": {
+    "read_skill_file": 2,
+    "delegate": 7,
+    "ask_user": 2,
+    "reply": 1
+   }
+  },
+  {
+   "stage": 5,
+   "name": "refuse a price change",
+   "finish": "reply",
+   "seconds": 31.6,
+   "turns": 2,
+   "completion_tokens": 205,
+   "max_prompt_tokens": 6549,
+   "tool_calls": {
+    "read_skill_file": 1,
+    "reply": 1
+   }
+  },
+  {
+   "stage": 6,
+   "name": "claim pack after a break-in",
+   "finish": "reply",
+   "seconds": 927.5,
+   "turns": 7,
+   "completion_tokens": 7716,
+   "max_prompt_tokens": 25347,
+   "tool_calls": {
+    "delegate": 6,
+    "read_skill_file": 2,
+    "ask_user": 1,
+    "reply": 1
+   }
+  }
+ ]
+}
+saved to tests/rehearsal/local-runs/exp4-written-bookkeeping/r3_remote-1111_think-off_20261125-0122

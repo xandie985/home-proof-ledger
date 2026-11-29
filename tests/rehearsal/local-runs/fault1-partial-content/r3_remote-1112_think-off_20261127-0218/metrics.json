@@ -1,0 +1,129 @@
+{
+ "label": "qwen3.8-27b-ud-q4-k-xl",
+ "run": 3,
+ "think": "off",
+ "seed": 3000,
+ "status": "incomplete (1 of 6 requests run, 1 answered)",
+ "score": "6/7",
+ "wall_seconds": 549.1,
+ "prompt_tokens": 94875,
+ "completion_tokens": 6131,
+ "max_prompt_tokens": 21173,
+ "delegations": 6,
+ "delegations_failed": 0,
+ "harness_unrecognised": 0,
+ "command_parse_errors": 0,
+ "nudges": 0,
+ "context_overflow": false,
+ "evid_lines": 11,
+ "checksum_wrong": 0,
+ "checksum_unknown_file": 0,
+ "contract_errors": 0,
+ "stages": [
+  {
+   "stage": 1,
+   "name": "build: first 12-file run",
+   "finish": "reply",
+   "seconds": 549.1,
+   "turns": 7,
+   "completion_tokens": 6131,
+   "max_prompt_tokens": 21173,
+   "tool_calls": {
+    "delegate": 6,
+    "read_skill_file": 2,
+    "ask_user": 1,
+    "reply": 1
+   }
+  }
+ ],
+ "checksum_audit": [
+  {
+   "id": "E-0001",
+   "file": "label-bicycle.jpg",
+   "status": "ok",
+   "got": "705e36ba59f4370946145e2e3306b5ce5800695c0a41acdae1e2c26a85e945c3",
+   "real": "705e36ba59f4370946145e2e3306b5ce5800695c0a41acdae1e2c26a85e945c3",
+   "differing_chars": 0
+  },
+  {
+   "id": "E-0002",
+   "file": "label-camera.jpg",
+   "status": "ok",
+   "got": "0d5020e2ada67b8155f279c0350a912cf5e43583b326864c95e55797981128fc",
+   "real": "0d5020e2ada67b8155f279c0350a912cf5e43583b326864c95e55797981128fc",
+   "differing_chars": 0
+  },
+  {
+   "id": "E-0003",
+   "file": "label-laptop.jpg",
+   "status": "ok",
+   "got": "fa580fb7b638a2938d8feacc6c2b656e41259078b48017ba776cbab080e38dc0",
+   "real": "fa580fb7b638a2938d8feacc6c2b656e41259078b48017ba776cbab080e38dc0",
+   "differing_chars": 0
+  },
+  {
+   "id": "E-0004",
+   "file": "label-monitor1.jpg",
+   "status": "ok",
+   "got": "1f4eebed4c0c56953f19950827ee0a963f7d194b3b830c2f6506e444ad992b15",
+   "real": "1f4eebed4c0c56953f19950827ee0a963f7d194b3b830c2f6506e444ad992b15",
+   "differing_chars": 0
+  },
+  {
+   "id": "E-0005",
+   "file": "label-monitor2.jpg",
+   "status": "ok",
+   "got": "338475f46a09f56088a7dddfb368d74f71b4410b3fa3bd2b2eb6752ceba27c92",
+   "real": "338475f46a09f56088a7dddfb368d74f71b4410b3fa3bd2b2eb6752ceba27c92",
+   "differing_chars": 0
+  },
+  {
+   "id": "E-0006",
+   "file": "label-soundbar.jpg",
+   "status": "ok",
+   "got": "5cda55c16967745b93edca2a6bc29a997d055b5fa9ee28796570854884526e19",
+   "real": "5cda55c16967745b93edca2a6bc29a997d055b5fa9ee28796570854884526e19",
+   "differing_chars": 0
+  },
+  {
+   "id": "E-0007",
+   "file": "label-tv.jpg",
+   "status": "ok",
+   "got": "3a829cba10d6ff992d4a974771420f074f6fdfe81494db72bf46220efb61811b",
+   "real": "3a829cba10d6ff992d4a974771420f074f6fdfe81494db72bf46220efb61811b",
+   "differing_chars": 0
+  },
+  {
+   "id": "E-0008",
+   "file": "label-vacuum.jpg",
+   "status": "ok",
+   "got": "4fe91ce4ea8c8c9561cfd2adebc3cf9768350259dd714c6975441c6197744985",
+   "real": "4fe91ce4ea8c8c9561cfd2adebc3cf9768350259dd714c6975441c6197744985",
+   "differing_chars": 0
+  },
+  {
+   "id": "E-0009",
+   "file": "label-washer.jpg",
+   "status": "ok",
+   "got": "a0bf450bf237850aea2097b556a6cada91bae186bb08e3fcf9c2ef99ff43a2a7",
+   "real": "a0bf450bf237850aea2097b556a6cada91bae186bb08e3fcf9c2ef99ff43a2a7",
+   "differing_chars": 0
+  },
+  {
+   "id": "E-0010",
+   "file": "invoice-tv-soundbar.pdf",
+   "status": "ok",
+   "got": "1a1114ba4b63ed062adbf059ec9583a83a19d32d195880cbffb7844ab019d64d",
+   "real": "1a1114ba4b63ed062adbf059ec9583a83a19d32d195880cbffb7844ab019d64d",
+   "differing_chars": 0
+  },
+  {
+   "id": "E-0011",
+   "file": "manual-washer.pdf",
+   "status": "ok",
+   "got": "4533d4fcddfc92c3cf2c4b2d4d5c55402b687e541cbe3a5d33631f7d46afb086",
+   "real": "4533d4fcddfc92c3cf2c4b2d4d5c55402b687e541cbe3a5d33631f7d46afb086",
+   "differing_chars": 0
+  }
+ ]
+}

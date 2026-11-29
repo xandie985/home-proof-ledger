@@ -1,0 +1,76 @@
+[
+ {
+  "write": 1,
+  "lines": 40,
+  "ok": false,
+  "errors": [
+   {
+    "code": "evid-cap",
+    "line": 0,
+    "field": "EVID",
+    "message": "This write adds 14 evidence lines; a run adds at most 12. Split the folder across runs."
+   }
+  ],
+  "warnings": [
+   {
+    "code": "user-confirmed",
+    "line": 34,
+    "field": "basis",
+    "message": "user-confirmed is accepted on trust; the scorer checks that the user was actually asked."
+   },
+   {
+    "code": "user-confirmed",
+    "line": 35,
+    "field": "basis",
+    "message": "user-confirmed is accepted on trust; the scorer checks that the user was actually asked."
+   }
+  ]
+ },
+ {
+  "write": 2,
+  "lines": 25,
+  "ok": false,
+  "errors": [
+   {
+    "code": "basis-ambiguous",
+    "line": 20,
+    "field": "basis",
+    "message": "model-exact fits 2 items (I-0004, I-0005). Several units share this model, so only the user can choose: use user-confirmed."
+   },
+   {
+    "code": "basis-ambiguous",
+    "line": 21,
+    "field": "basis",
+    "message": "model-exact fits 2 items (I-0004, I-0005). Several units share this model, so only the user can choose: use user-confirmed."
+   }
+  ],
+  "warnings": [
+   {
+    "code": "user-confirmed",
+    "line": 18,
+    "field": "basis",
+    "message": "user-confirmed is accepted on trust; the scorer checks that the user was actually asked."
+   },
+   {
+    "code": "user-confirmed",
+    "line": 19,
+    "field": "basis",
+    "message": "user-confirmed is accepted on trust; the scorer checks that the user was actually asked."
+   }
+  ]
+ },
+ {
+  "write": 3,
+  "lines": 2,
+  "ok": true,
+  "errors": [],
+  "warnings": []
+ },
+ {
+  "write": 4,
+  "lines": 6,
+  "ok": true,
+  "errors": [],
+  "warnings": []
+ }
+]

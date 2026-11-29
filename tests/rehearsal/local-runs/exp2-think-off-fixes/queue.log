@@ -1,0 +1,8 @@
+2026-11-24 02:02:57  server remote-1111: http://localhost:1111/v1, 1 slot(s), model qwen3.8-27b-ud-q4-k-xl
+2026-11-24 02:02:57  server mac-9931: http://localhost:9931/v1, 1 slot(s), model unsloth/Qwen3.8-27B-GGUF:Q4_K_XL
+2026-11-24 02:02:57  queue exp2-think-off-fixes: runs [1, 2], thinking off
+2026-11-24 02:02:57  start r1 on remote-1111 slot 1
+2026-11-24 02:03:02  start r2 on mac-9931 slot 1
+2026-11-24 02:28:57  done  r1 on remote-1111: exit 0 after 26 min 
+2026-11-24 02:56:50  done  r2 on mac-9931: exit 0 after 54 min 
+2026-11-24 02:56:50  queue finished: 2 run(s), 0 failed

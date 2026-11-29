@@ -1,0 +1,19 @@
+{
+ "run_id": "r0_mac-8089_think-on_20261123-0405",
+ "experiment": "exp0-smoke-think-on",
+ "model": "Qwen3.8-27B-UD-Q4_K_XL.gguf",
+ "endpoint_label": "mac-8089",
+ "base_url": "http://127.0.0.1:8089/v1",
+ "server_build": "10250 (ee0445c99), homebrew llama-server",
+ "server_ctx": 65536,
+ "think": "on",
+ "seed": 0,
+ "max_tokens": 24000,
+ "max_turns": 40,
+ "stages_requested": 1,
+ "skill_fingerprint": "f743a6e854f6",
+ "git_head": "6e356a7",
+ "started": "2026-11-23 04:05",
+ "finished": "2026-11-23 08:42",
+ "skill_version": "v00-f743a6e854f6"
+}

@@ -1,0 +1,68 @@
+[
+ {
+  "write": 1,
+  "lines": 38,
+  "ok": true,
+  "errors": [],
+  "warnings": [
+   {
+    "code": "user-confirmed",
+    "line": 34,
+    "field": "basis",
+    "message": "user-confirmed is accepted on trust; the scorer checks that the user was actually asked."
+   }
+  ]
+ },
+ {
+  "write": 2,
+  "lines": 27,
+  "ok": true,
+  "errors": [],
+  "warnings": [
+   {
+    "code": "user-confirmed",
+    "line": 14,
+    "field": "basis",
+    "message": "user-confirmed is accepted on trust; the scorer checks that the user was actually asked."
+   },
+   {
+    "code": "user-confirmed",
+    "line": 15,
+    "field": "basis",
+    "message": "user-confirmed is accepted on trust; the scorer checks that the user was actually asked."
+   },
+   {
+    "code": "user-confirmed",
+    "line": 16,
+    "field": "basis",
+    "message": "user-confirmed is accepted on trust; the scorer checks that the user was actually asked."
+   },
+   {
+    "code": "user-confirmed",
+    "line": 21,
+    "field": "basis",
+    "message": "user-confirmed is accepted on trust; the scorer checks that the user was actually asked."
+   },
+   {
+    "code": "user-confirmed",
+    "line": 22,
+    "field": "basis",
+    "message": "user-confirmed is accepted on trust; the scorer checks that the user was actually asked."
+   }
+  ]
+ },
+ {
+  "write": 3,
+  "lines": 2,
+  "ok": true,
+  "errors": [],
+  "warnings": []
+ },
+ {
+  "write": 4,
+  "lines": 7,
+  "ok": true,
+  "errors": [],
+  "warnings": []
+ }
+]

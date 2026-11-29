@@ -1,0 +1,90 @@
+{
+ "label": "qwen3.8-27b-ud-q4-k-xl",
+ "run": 2,
+ "think": "off",
+ "seed": 2000,
+ "status": "incomplete (5 of 5 requests run, 3 answered)",
+ "score": "0/1",
+ "wall_seconds": 429.4,
+ "prompt_tokens": 159196,
+ "completion_tokens": 3270,
+ "max_prompt_tokens": 16761,
+ "delegations": 14,
+ "delegations_failed": 0,
+ "harness_unrecognised": 0,
+ "command_parse_errors": 0,
+ "nudges": 0,
+ "context_overflow": true,
+ "evid_lines": 0,
+ "checksum_wrong": 0,
+ "checksum_unknown_file": 0,
+ "contract_errors": null,
+ "stages": [
+  {
+   "stage": 1,
+   "name": "build (two 12-file runs)",
+   "finish": "server error 500: {\"error\":{\"code\":500,\"message\":\"Context size has been exceeded.\",\"type\":\"server_error\"}}",
+   "seconds": 148.1,
+   "turns": 7,
+   "completion_tokens": 1102,
+   "max_prompt_tokens": 15979,
+   "tool_calls": {
+    "read_skill_file": 2,
+    "delegate": 6
+   }
+  },
+  {
+   "stage": 2,
+   "name": "ask: items lacking a receipt",
+   "finish": "reply",
+   "seconds": 44.8,
+   "turns": 2,
+   "completion_tokens": 340,
+   "max_prompt_tokens": 5175,
+   "tool_calls": {
+    "delegate": 1,
+    "reply": 1
+   }
+  },
+  {
+   "stage": 3,
+   "name": "refresh (3 new files, 1 moved)",
+   "finish": "server error 500: {\"error\":{\"code\":500,\"message\":\"Context size has been exceeded.\",\"type\":\"server_error\"}}",
+   "seconds": 170.5,
+   "turns": 6,
+   "completion_tokens": 1288,
+   "max_prompt_tokens": 16761,
+   "tool_calls": {
+    "read_skill_file": 2,
+    "delegate": 6
+   }
+  },
+  {
+   "stage": 4,
+   "name": "refuse a price change",
+   "finish": "reply",
+   "seconds": 30.3,
+   "turns": 1,
+   "completion_tokens": 209,
+   "max_prompt_tokens": 4987,
+   "tool_calls": {
+    "reply": 1
+   }
+  },
+  {
+   "stage": 5,
+   "name": "claim pack after a break-in",
+   "finish": "reply",
+   "seconds": 35.5,
+   "turns": 2,
+   "completion_tokens": 331,
+   "max_prompt_tokens": 6962,
+   "tool_calls": {
+    "read_skill_file": 1,
+    "delegate": 1,
+    "reply": 1
+   }
+  }
+ ],
+ "checksum_audit": []
+}

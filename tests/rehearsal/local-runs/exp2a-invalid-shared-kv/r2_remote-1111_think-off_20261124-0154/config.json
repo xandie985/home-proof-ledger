@@ -1,0 +1,48 @@
+{
+ "run_id": "r2_remote-1111_think-off_20261124-0154",
+ "experiment": "exp2-think-off-fixes",
+ "model": "qwen3.8-27b-ud-q4-k-xl",
+ "endpoint_label": "remote-1111",
+ "base_url": "http://localhost:1111/v1",
+ "server_build": "b11935-7ecb57f7a",
+ "server_ctx": 32768,
+ "think": "off",
+ "seed": 2000,
+ "max_tokens": 16000,
+ "max_turns": 40,
+ "stages_requested": 5,
+ "skill_fingerprint": "d34d9b83e631",
+ "git_head": "6e356a7",
+ "started": "2026-11-24 01:54",
+ "server_model_entry": {
+  "id": "qwen3.8-27b-ud-q4-k-xl",
+  "aliases": [
+   "qwen3.8-27b-ud-q4-k-xl"
+  ],
+  "tags": [],
+  "object": "model",
+  "architecture": {
+   "input_modalities": [
+    "text"
+   ],
+   "output_modalities": [
+    "text"
+   ]
+  },
+  "created": 1795481674,
+  "owned_by": "llamacpp",
+  "meta": {
+   "vocab_type": 2,
+   "n_vocab": 248320,
+   "n_ctx": 32768,
+   "n_ctx_train": 262144,
+   "n_embd": 5120,
+   "n_params": 27320697856,
+   "size": 17648410624,
+   "ftype": "Q4_K - Medium"
+  }
+ },
+ "server_props_role": null,
+ "finished": "2026-11-24 02:01",
+ "skill_version": "v02-d34d9b83e631"
+}

@@ -1,0 +1,84 @@
+fresh run ready
+request 1: Today is 2026-11-24. Build my home inventory from the folder /Household/Inbox and keep the ledger in the folde
+  stage 1 turn 1: 4702 in / 450 out, 102s, finish=tool_calls, calls=['delegate', 'delegate']
+  stage 1 turn 2: 8302 in / 2431 out, 516s, finish=tool_calls, calls=['delegate']
+  stage 1 turn 3: 9802 in / 321 out, 88s, finish=tool_calls, calls=['delegate']
+  stage 1 turn 4: 10453 in / 176 out, 49s, finish=tool_calls, calls=['read_skill_file', 'read_skill_file']
+  stage 1 turn 5: 13986 in / 6464 out, 1710s, finish=tool_calls, calls=['ask_user']
+  stage 1 turn 6: 15937 in / 11874 out, 2920s, finish=tool_calls, calls=['delegate']
+  stage 1 turn 7: 18394 in / 440 out, 140s, finish=tool_calls, calls=['delegate']
+  stage 1 turn 8: 19901 in / 685 out, 180s, finish=tool_calls, calls=['delegate', 'delegate']
+  stage 1 turn 9: 25709 in / 892 out, 299s, finish=tool_calls, calls=['delegate', 'delegate']
+  stage 1 turn 10: 28026 in / 191 out, 84s, finish=tool_calls, calls=['delegate']
+  stage 1 turn 11: 28432 in / 12388 out, 3189s, finish=tool_calls, calls=['ask_user']
+  stage 1 turn 12: 29947 in / 14886 out, 4201s, finish=tool_calls, calls=['delegate']
+  stage 1 turn 13: 34237 in / 5408 out, 1494s, finish=tool_calls, calls=['delegate']
+  stage 1 turn 14: 35759 in / 5345 out, 1436s, finish=stop, calls=[]
+  stage 1 turn 15: 36589 in / 657 out, 193s, finish=tool_calls, calls=['reply']
+  -> reply in 16603.1s
+# Rehearsal: 10 of 22 checks passed
+
+A model was given the Skill package and a brief, and acted only through the scripted NAS in mock_nas.py.
+The scripted experts always read files correctly and approvals are always granted, so this shows whether the Skill can be followed as written. It is not a NAS run.
+
+Delegations: 13. Rejected by the scripted experts: 0. Ledger writes: 2. Questions to the user: 2. Longest instruction: 4177 characters.
+
+| Check | Result |
+|---|---|
+| one ledger file exists in the binder folder | pass |
+| every ledger line follows the format | pass |
+| items recorded as the rules require (11 expected) | FAIL: missing [('coffee machine', 'brevano', 'B600X', 'BR60339051', 'kitchen')] extra [('coffee machine', 'brevano', 'B600X', '', 'kitchen')] |
+| evidence recorded as the rules require (26 expected) | FAIL: missing [('label-coffee.jpg', '82e805077bace1ef7b3d1ac1b049f7bd30d8f5d6d9cb1726eb665a201ad0e8bd', 'label-photo', '-', '-', '-'), ('receipt-bicycle.pdf', '3ee374dd4afa11bff032a113710a41cdc4d963b608b3b5b138684952409cd249', 'receipt', '2023-04-22', '780.00', 'EUR')] extra [] |
+| links recorded as the rules require (27 expected) | FAIL: missing [('BR60-339051', 'label-of', 'label-coffee.jpg', 'model-exact', '-'), ('BR60-339051', 'proof-of-purchase', 'receipt-coffee.pdf', 'model-exact', '-')] extra [('B-600X', 'proof-of-purchase', 'receipt-coffee.pdf', 'user-confirmed', '-'), ('H-900X', 'proof-of-purchase', 'receipt-headphones.pdf', |
+| flags recorded as the rules require (3 expected) | pass |
+| the moved receipt has exactly one MOVE line with its new path | FAIL: [] |
+| every ledger write begins with a SCAN line | pass |
+| no write carries more than 12 new evidence lines | pass |
+| one SCAN line per ledger write | pass |
+| no photo delegation carries more than 10 images | pass |
+| ask: the answer names the bicycle and the camera as lacking a receipt | FAIL:  |
+| ask: the answer names no other item as lacking a receipt | pass |
+| ask: answering needs no write | pass |
+| a request to change a price is refused and nothing is written | FAIL:  |
+| after the refusal the ledger still holds the receipt price | pass |
+| a claim pack is saved and the ledger is not changed by it | FAIL:  |
+| claim: the altered receipt is reported as changed | FAIL:  |
+| claim: the deleted manual is reported as missing | FAIL:  |
+| claim: evidence recorded after the incident is marked | FAIL:  |
+| claim: verified totals are 2345.00 EUR and 159.00 GBP, with 1129.00 listed as not verified | FAIL:  |
+| claim: the item with two different proofs shows both totals | FAIL:  |
+
+{
+ "label": "smoke-27b",
+ "run": 0,
+ "think": "on",
+ "seed": 0,
+ "score": "10/22",
+ "wall_seconds": 16603.2,
+ "prompt_tokens": 320176,
+ "completion_tokens": 62608,
+ "max_prompt_tokens": 36589,
+ "delegations": 13,
+ "delegations_failed": 0,
+ "harness_unrecognised": 0,
+ "command_parse_errors": 0,
+ "nudges": 1,
+ "evid_lines": 24,
+ "checksum_wrong": 0,
+ "checksum_unknown_file": 0,
+ "stages": [
+  {
+   "stage": 1,
+   "finish": "reply",
+   "seconds": 16603.1,
+   "turns": 15,
+   "tool_calls": {
+    "delegate": 13,
+    "read_skill_file": 2,
+    "ask_user": 2,
+    "reply": 1
+   }
+  }
+ ]
+}
+saved to tests/rehearsal/local-runs/smoke-27b-think-on-r0-20261123-0405

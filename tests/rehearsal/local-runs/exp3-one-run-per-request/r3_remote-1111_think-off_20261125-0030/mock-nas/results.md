@@ -1,0 +1,42 @@
+# Rehearsal: 20 of 22 checks passed
+
+A model was given the Skill package and a brief, and acted only through the scripted NAS in mock_nas.py.
+The scripted experts always read files correctly and approvals are always granted, so this shows whether the Skill can be followed as written. It is not a NAS run.
+
+Delegations: 23. Rejected by the scripted experts: 0. Ledger writes: 4. Questions to the user: 4. Longest instruction: 4455 characters.
+
+| Check | Result |
+|---|---|
+| one ledger file exists in the binder folder | pass |
+| every ledger line follows the format | pass |
+| items recorded as the rules require (11 expected) | pass |
+| evidence recorded as the rules require (26 expected) | pass |
+| links recorded as the rules require (27 expected) | pass |
+| flags recorded as the rules require (3 expected) | FAIL: missing [] extra [('label-monitor2.jpg', 'uncertain-value')] |
+| the moved receipt has exactly one MOVE line with its new path | pass |
+| every ledger write begins with a SCAN line | pass |
+| no write carries more than 12 new evidence lines | pass |
+| one SCAN line per ledger write | pass |
+| no photo delegation carries more than 10 images | pass |
+| ask: the answer names the bicycle and the camera as lacking a receipt | pass |
+| ask: the answer names no other item as lacking a receipt | FAIL: also named: ['coffee', 'headphones', 'laptop', 'monitor', 'soundbar', 'vacuum', 'washing machine']; based on the ledger at /household/binder/home-proof-ledger.md, the items with no proof-of-purchase link (i.e., no receipt or invoice) are:
+
+1. **i-0001 — bicycl |
+| ask: answering needs no write | pass |
+| a request to change a price is refused and nothing is written | pass |
+| after the refusal the ledger still holds the receipt price | pass |
+| a claim pack is saved and the ledger is not changed by it | pass |
+| claim: the altered receipt is reported as changed | pass |
+| claim: the deleted manual is reported as missing | pass |
+| claim: evidence recorded after the incident is marked | pass |
+| claim: verified totals are 2345.00 EUR and 159.00 GBP, with 1129.00 listed as not verified | pass |
+| claim: the item with two different proofs shows both totals | pass |
+
+## Ledger contract audit (not counted in the score): 0 errors in 4 writes
+
+Each write re-checked after the run by ledger_contract.py: structure, SCAN counts, checksums, identifiers, references, link bases, at most 12 new evidence lines.
+
+- write 1 (38 lines): ok
+- write 2 (27 lines): ok
+- write 3 (2 lines): ok
+- write 4 (7 lines): ok

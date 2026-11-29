@@ -1,0 +1,22 @@
+[
+ {
+  "stage": 1,
+  "turns": 15,
+  "tool_calls": {
+   "delegate": 13,
+   "read_skill_file": 2,
+   "ask_user": 2,
+   "reply": 1
+  },
+  "parse_errors": 0,
+  "nudges": 1,
+  "prompt_tokens": 320176,
+  "completion_tokens": 62608,
+  "max_prompt_tokens": 36589,
+  "seconds": 16603.1,
+  "replied": true,
+  "finish": "reply",
+  "name": "build (two 12-file runs)",
+  "context_overflow": false
+ }
+]

@@ -1,0 +1,98 @@
+[
+ {
+  "id": "v00-f743a6e854f6",
+  "fingerprint": "f743a6e854f6",
+  "created": "2026-11-16 02:50",
+  "skill_words": 2903,
+  "files": [
+   "SKILL.md",
+   "references/capability-map.md",
+   "references/disclosures.md",
+   "references/ledger-format.md",
+   "references/matching-and-answer-rules.md",
+   "references/validation-plan.md"
+  ],
+  "note": "first complete version",
+  "published": false
+ },
+ {
+  "id": "v01-daddc473287a",
+  "fingerprint": "daddc473287a",
+  "created": "2026-11-23 22:10",
+  "skill_words": 2919,
+  "files": [
+   "SKILL.md",
+   "references/capability-map.md",
+   "references/disclosures.md",
+   "references/ledger-format.md",
+   "references/matching-and-answer-rules.md",
+   "references/validation-plan.md"
+  ],
+  "note": "first used by exp1-think-off-full",
+  "published": false
+ },
+ {
+  "id": "v02-d34d9b83e631",
+  "fingerprint": "d34d9b83e631",
+  "created": "2026-11-24 01:54",
+  "skill_words": 3170,
+  "files": [
+   "SKILL.md",
+   "references/capability-map.md",
+   "references/disclosures.md",
+   "references/ledger-format.md",
+   "references/matching-and-answer-rules.md",
+   "references/validation-plan.md"
+  ],
+  "note": "first used by exp2a-invalid-shared-kv",
+  "published": false
+ },
+ {
+  "id": "v03-2825a5750cde",
+  "fingerprint": "2825a5750cde",
+  "created": "2026-11-25 00:30",
+  "skill_words": 2807,
+  "files": [
+   "SKILL.md",
+   "references/capability-map.md",
+   "references/disclosures.md",
+   "references/ledger-format.md",
+   "references/matching-and-answer-rules.md",
+   "references/validation-plan.md"
+  ],
+  "note": "first used by exp3-one-run-per-request",
+  "published": false
+ },
+ {
+  "id": "v04-cec531ba9cfa",
+  "fingerprint": "cec531ba9cfa",
+  "created": "2026-11-25 01:22",
+  "skill_words": 2885,
+  "files": [
+   "SKILL.md",
+   "references/capability-map.md",
+   "references/disclosures.md",
+   "references/ledger-format.md",
+   "references/matching-and-answer-rules.md",
+   "references/validation-plan.md"
+  ],
+  "note": "first used by exp4-written-bookkeeping",
+  "published": false
+ },
+ {
+  "id": "v05-816eea206438",
+  "fingerprint": "816eea206438",
+  "created": "2026-11-29 23:42",
+  "skill_words": 2885,
+  "files": [
+   "SKILL.md",
+   "references/capability-map.md",
+   "references/disclosures.md",
+   "references/ledger-format.md",
+   "references/matching-and-answer-rules.md",
+   "references/validation-plan.md"
+  ],
+  "note": "published text: v04 with disclosures and validation status reworded",
+  "published": true
+ }
+]

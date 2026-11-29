@@ -1,0 +1,124 @@
+{
+ "run_id": "r2_mac-9931_think-off_20261124-0203",
+ "experiment": "exp2-think-off-fixes",
+ "model": "unsloth/Qwen3.8-27B-GGUF:Q4_K_XL",
+ "endpoint_label": "mac-9931",
+ "base_url": "http://localhost:9931/v1",
+ "server_build": "b12375-9d25e0014",
+ "server_ctx": "32768",
+ "think": "off",
+ "seed": 2000,
+ "max_tokens": 16000,
+ "max_turns": 40,
+ "stages_requested": 5,
+ "skill_fingerprint": "d34d9b83e631",
+ "git_head": "6e356a7",
+ "started": "2026-11-24 02:03",
+ "server_model_entry": {
+  "id": "unsloth/Qwen3.8-27B-GGUF:Q4_K_XL",
+  "aliases": [],
+  "tags": [
+   "chat"
+  ],
+  "object": "model",
+  "owned_by": "llamacpp",
+  "created": 1795482182,
+  "status": {
+   "value": "unloaded",
+   "args": [
+    "~/.llama-app/llama",
+    "serve",
+    "--host",
+    "127.0.0.1",
+    "--log-colors",
+    "off",
+    "--port",
+    "52722",
+    "--sleep-idle-seconds",
+    "300",
+    "--spec-default",
+    "--spec-draft-n-max",
+    "3",
+    "--spec-type",
+    "draft-mtp",
+    "--tags",
+    "chat",
+    "--alias",
+    "unsloth/Qwen3.8-27B-GGUF:Q4_K_XL",
+    "--ctx-size",
+    "32768",
+    "--fit-target",
+    "1024",
+    "--model",
+    "~/.cache/huggingface/hub/models--unsloth--Qwen3.8-27B-GGUF/snapshots/4af51b3542f775b0a8e4b310bfb3f17e01c306c9/Qwen3.8-27B-UD-Q4_K_XL.gguf",
+    "--mmproj",
+    "~/.cache/huggingface/hub/models--unsloth--Qwen3.8-27B-GGUF/snapshots/4af51b3542f775b0a8e4b310bfb3f17e01c306c9/mmproj-BF16.gguf",
+    "--ubatch-size",
+    "2048"
+   ],
+   "preset": "[unsloth/Qwen3.8-27B-GGUF:Q4_K_XL]\nlog-colors = off\nsleep-idle-seconds = 300\nspec-default = 1\nspec-draft-n-max = 3\nspec-type = draft-mtp\nctx-size = 32768\nfit-target = 1024\nmodel = ~/.cache/huggingface/hub/models--unsloth--Qwen3.8-27B-GGUF/snapshots/4af51b3542f775b0a8e4b310bfb3f17e01c306c9/Qwen3.8-27B-UD-Q4_K_XL.gguf\nmmproj = ~/.cache/huggingface/hub/models--unsloth--Qwen3.8-27B-GGUF/snapshots/4af51b3542f775b0a8e4b310bfb3f17e01c306c9/mmproj-BF16.gguf\nubatch-size = 2048\n\n"
+  },
+  "architecture": {
+   "input_modalities": [
+    "text",
+    "image",
+    "video"
+   ],
+   "output_modalities": [
+    "text"
+   ]
+  },
+  "source": "preset",
+  "can_remove": false,
+  "context_length": 262144,
+  "memory": {
+   "status": "measured",
+   "min": {
+    "n_ctx": 32768,
+    "devices": [
+     {
+      "kind": "device",
+      "name": "MTL0",
+      "model": 16933249024,
+      "context": 4657774592,
+      "compute": 2336841760,
+      "total": 26800603136,
+      "free": 26800144384
+     },
+     {
+      "kind": "host",
+      "name": "Host",
+      "model": 715161600,
+      "context": 0,
+      "compute": 605241408
+     }
+    ]
+   },
+   "max": {
+    "n_ctx": 32768,
+    "devices": [
+     {
+      "kind": "device",
+      "name": "MTL0",
+      "model": 16933249024,
+      "context": 4657774592,
+      "compute": 2336841760,
+      "total": 26800603136,
+      "free": 26800144384
+     },
+     {
+      "kind": "host",
+      "name": "Host",
+      "model": 715161600,
+      "context": 0,
+      "compute": 605241408
+     }
+    ]
+   },
+   "effective": null
+  }
+ },
+ "server_props_role": "router",
+ "finished": "2026-11-24 02:56",
+ "skill_version": "v02-d34d9b83e631"
+}

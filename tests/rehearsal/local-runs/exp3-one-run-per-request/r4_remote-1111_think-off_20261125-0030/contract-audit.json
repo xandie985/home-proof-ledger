@@ -1,0 +1,74 @@
+[
+ {
+  "write": 1,
+  "lines": 39,
+  "ok": false,
+  "errors": [
+   {
+    "code": "evid-cap",
+    "line": 0,
+    "field": "EVID",
+    "message": "This write adds 13 evidence lines; a run adds at most 12. Split the folder across runs."
+   }
+  ],
+  "warnings": []
+ },
+ {
+  "write": 2,
+  "lines": 26,
+  "ok": false,
+  "errors": [
+   {
+    "code": "basis-not-justified",
+    "line": 15,
+    "field": "basis",
+    "message": "model-exact needs the evidence model '-' to equal the item model 'T14-G3'."
+   },
+   {
+    "code": "basis-not-justified",
+    "line": 16,
+    "field": "basis",
+    "message": "model-exact needs the evidence model '-' to equal the item model 'NV-55Q2'."
+   }
+  ],
+  "warnings": [
+   {
+    "code": "user-confirmed",
+    "line": 13,
+    "field": "basis",
+    "message": "user-confirmed is accepted on trust; the scorer checks that the user was actually asked."
+   },
+   {
+    "code": "user-confirmed",
+    "line": 14,
+    "field": "basis",
+    "message": "user-confirmed is accepted on trust; the scorer checks that the user was actually asked."
+   },
+   {
+    "code": "user-confirmed",
+    "line": 19,
+    "field": "basis",
+    "message": "user-confirmed is accepted on trust; the scorer checks that the user was actually asked."
+   },
+   {
+    "code": "user-confirmed",
+    "line": 20,
+    "field": "basis",
+    "message": "user-confirmed is accepted on trust; the scorer checks that the user was actually asked."
+   },
+   {
+    "code": "user-confirmed",
+    "line": 21,
+    "field": "basis",
+    "message": "user-confirmed is accepted on trust; the scorer checks that the user was actually asked."
+   }
+  ]
+ },
+ {
+  "write": 3,
+  "lines": 7,
+  "ok": true,
+  "errors": [],
+  "warnings": []
+ }
+]
