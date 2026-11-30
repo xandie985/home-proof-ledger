@@ -63,6 +63,8 @@ The parent agent was a real local model (Qwen3.8-27B, 4-bit, thinking off, 32k-t
 | v03 | one 12-file run per request, shorter text | 4 | **20.0 ± 2.0** | 17–21 |
 | v04 | bookkeeping turned into writing | 4 | 19.0 ± 2.6 | 16–22 |
 
+These scores come from the current scorer. The run console opens on the scores as first recorded, out of 22, so the best run reads 21/22 there and 22/23 here; pick **Re-scored: harness-v2** in its scores menu to match this table. For these runs the current scorer adds one check, that no evidence field was dropped or altered, and changes one earlier verdict, from fail to pass in a v01 run ([run-by-run comparison](tests/expected/rescored.md)).
+
 v03 and v04 can't be told apart on score at this number of runs. v04 did fix what it targeted: false mismatch flags fell from 3 to 0, and no answer drafted a wrong list first.
 
 What the runs showed:
