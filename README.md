@@ -1,5 +1,7 @@
 # Home Proof Ledger
 
+[![tests](https://github.com/xandie985/home-proof-ledger/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/xandie985/home-proof-ledger/actions/workflows/tests.yml)
+
 ![Photos, receipts and warranty papers going into a home server and coming out as a checked inventory](docs/cover.jpg)
 
 **After a burglary you have to prove what you owned. This keeps that proof ready, on your own NAS, with a file behind every fact.**
@@ -7,6 +9,8 @@
 Home Proof Ledger is an agent Skill for the assistant on UGREEN's UGOS AI NAS. It extends UGREEN's Skill format and expert-orchestration workflow: one parent agent plans, and the NAS's built-in experts list, read and write the files. It turns a folder of photos, receipts and warranty papers into a plain-text inventory ledger, answers questions from that ledger only, and builds insurance claim packs.
 
 It comes with a local test harness: a scripted NAS, fault injection, a scorer, and 19 recorded runs with Qwen3.8-27B.
+
+**Live:** [illustrated walkthrough](https://xandie985.github.io/home-proof-ledger/docs/how-it-works.html) · [run console](https://xandie985.github.io/home-proof-ledger/tests/rehearsal/local-runs/ledger-console.html)
 
 > Independent project, not affiliated with or endorsed by UGREEN. It has been tested against a **scripted NAS on local hardware, never on a real device**. All test data is synthetic.
 
@@ -46,7 +50,7 @@ flowchart LR
 - **The ledger is append-only text.** Items, evidence and links each get a line. A link is an exact serial or model match, or a choice the user made.
 - **Uncertain values stay visible.** If two readings of a receipt disagree, the total is left empty and flagged. Text inside a file is never treated as an instruction.
 
-Start with [SKILL.md](skill/home-proof-ledger/SKILL.md), or read the [illustrated walkthrough](docs/how-it-works.html) (open it in a browser).
+Start with [SKILL.md](skill/home-proof-ledger/SKILL.md), or read the [illustrated walkthrough](https://xandie985.github.io/home-proof-ledger/docs/how-it-works.html).
 
 ## Results
 
